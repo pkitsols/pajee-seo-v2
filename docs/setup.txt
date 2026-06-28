@@ -1,0 +1,23 @@
+PajeeSEO.online GitHub + Vercel Setup
+
+1. Upload this folder to a GitHub repository.
+2. Go to Vercel and import the repository.
+3. Add environment variables:
+   - PAGESPEED_API_KEY
+   - GOOGLE_CSE_API_KEY
+   - GOOGLE_CSE_ID
+4. Deploy.
+5. Test /api/seo?action=health.
+6. Connect your custom domain pajeeseo.online in Vercel domains.
+
+Hero Button Behavior:
+- Website URL + keyword submit starts loading immediately.
+- Page scrolls to SEO workflow.
+- Full report runs Keyword, PageSpeed, Website Audit, Visibility, and AI Summary one by one.
+
+Workflow Cards:
+1. Keyword Research, NLP & Intent
+2. PageSpeed & Core Web Vitals
+3. Website Audit with robots.txt and sitemap.xml
+4. Organic Visibility Signals and top related keyword rankings
+5. AI Summary and PajeeSEO execution roadmap

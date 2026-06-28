@@ -1,0 +1,13 @@
+{
+  "name": "pajeeseo-online-vercel",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PajeeSEO.online live SEO audit tool for GitHub and Vercel.",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
